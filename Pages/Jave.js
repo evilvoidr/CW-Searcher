@@ -6,9 +6,11 @@ function BnClk_SFX(){
     let audio = new Audio("../ui_imagine_select.ogg")
     audio.play()
 }
-if(!bodyT.endsWith(".")){
+if(!bodyT.endsWith("!") && !bodyT.endsWith(".") && !bodyT.endsWith("?")){
     body.textContent = bodyT + "."
 }
+
+
 Title.textContent = window.location.href.slice(window.location.href.lastIndexOf("/") + 1)
 Title.onclick = function(){
     window.open("info.html")

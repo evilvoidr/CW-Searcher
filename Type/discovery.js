@@ -18,6 +18,7 @@ const buttons2 = CW_List.map(name => {
     const Newbut = document.createElement("button")
     Newbut.textContent = name
     Newbut.classList = "DiscoveryBut"
+    Newbut.id = "DiscoveryBut"
     Newbut.addEventListener("click", () => {
         BnClk_SFX()
         window.open(BASE_URL + name)

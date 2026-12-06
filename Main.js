@@ -6,9 +6,9 @@ const srch = document.getElementById("Text")
 const sug = document.getElementById("sug")
 Etxt.style.opacity = 0
 
-
-if(window.location.href != "https://evilvoidr.github.io/CW-Searcher/"){
-    //document.getElementById("Bodyy").remove()
+// Holy bad code
+if(window.location.href != "https://evilvoidr.github.io/CW-Searcher/" && window.location.href != "http://127.0.0.1:5500/index.html"){
+    document.getElementById("Bodyy").remove()
 }
 
 const buttons = CW_List.map(name => {
@@ -20,6 +20,7 @@ const buttons = CW_List.map(name => {
         srch.value = name;
         BnClk_SFX()
         HA()
+        window.open(BaseUrl + srch.value.toUpperCase().trim())
     })
     sug.appendChild(Newbut)
     return Newbut
@@ -33,6 +34,11 @@ srch.addEventListener("input", (e) => {
     if(TextEdit === "") return HA()
     Etxt.style.opacity = 0;
     let Show = 0
+    
+    if(TextEdit == "EASTEREGG"){
+        srch.textContent == ""
+        window.open(BaseUrl + "EASTEREGG1" )
+    }
     for(const b of buttons){
         const matches = b.textContent.toUpperCase().includes(TextEdit);
         if(b.textContent.includes(TextEdit) && Show < 5){
@@ -52,8 +58,7 @@ document.addEventListener("keydown", (e) =>{
             window.open(BaseUrl + srch.value.toUpperCase().trim())
         }
         else{
-            Etxt.textContent = "Community world not found"
+            Etxt.textContent = "Community World not found"
             Etxt.style.opacity = 1
     }
 })
-
