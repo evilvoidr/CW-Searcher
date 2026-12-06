@@ -2,7 +2,16 @@
     font-family: "Yeep";
     src: url("https://evilvoidr.github.io/CW-Searcher/LilitaOne-Regular.ttf");
 }
-
+@media (max-width: 768px) {
+    body {
+        color: white;
+        font-family: Yeep;
+        padding: 0;
+        margin: 0;
+        background-image: url("suburb-corridor-wall.png");
+        cursor: default;
+    }
+}
 body {
     color: white;
     font-family: Yeep;
