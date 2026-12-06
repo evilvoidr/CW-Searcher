@@ -3,6 +3,13 @@
     src: url("https://evilvoidr.github.io/CW-Searcher/LilitaOne-Regular.ttf");
 }
 @media (max-width: 768px) {
+    body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: #1a1a1a url("suburb-corridor-wall.png") center / cover no-repeat;
+    }
     body {
         color: white;
         font-family: Yeep;
