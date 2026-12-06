@@ -21,9 +21,23 @@
 
 
 }
-@media (pointer:none), (pointer:coarse) {
-    input {
-        width: 70%;
+@media (max-width: 768px) {
+    #Text{
+    max-width: 100%;
+    width: 90%;
+    max-height: 100em;
+    height: 1.3em;
+    padding: 0.5em;
+    display: flex;
+    border-radius: 20px;
+    border-style: hidden;
+    stroke-linecap:round;
+    outline: none;
+    overflow: hidden;
+    }
+    #DiscoveryBut {
+        font-size: 80%;
+        align-items:start;
     }
     .DiscoveryBut {
     border-radius: 90px;
@@ -43,6 +57,13 @@
     font-family: Yeep;
     word-spacing: 1%;
     }   
+    #Title {
+        font-size: 20%;
+    }
+    body {
+        background-repeat: repeat-y;
+        background-size: contain;
+    }
 }
 
 
@@ -143,6 +164,7 @@ div {
     
 }
 #Main {
+    align-self: center;
     display: grid;
     grid-template-columns: repeat(3, auto);
     gap: 3px;
