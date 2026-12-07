@@ -16,6 +16,7 @@ const buttons = CW_List.map(name => {
     Newbut.textContent = name
     Newbut.hidden = true;
     Newbut.classList = "NewBut"
+    Newbut.id = "DiscoveryBut"
     Newbut.addEventListener("click", () => {
         srch.value = name;
         BnClk_SFX()
